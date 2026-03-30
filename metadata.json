@@ -1,0 +1,5 @@
+{
+  "name": "统计学特征动态展示工具",
+  "description": "展示均值、方差、偏度和峰度对数据分布特征的影响，帮助学生理解统计描述指标。",
+  "requestFramePermissions": []
+}
